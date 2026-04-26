@@ -1,0 +1,16 @@
+{
+  "projectId": "prj_JECDfiMx2uLS0NgqWEelJavhQixU",
+  "orgId": "team_6HOTAAgLmeGocUFr8lbvH5kD",
+  "projectName": "ai1-ventures",
+  "settings": {
+    "createdAt": 1777161644701,
+    "framework": "nextjs",
+    "devCommand": null,
+    "installCommand": null,
+    "buildCommand": null,
+    "outputDirectory": null,
+    "rootDirectory": null,
+    "directoryListing": false,
+    "nodeVersion": "24.x"
+  }
+}
